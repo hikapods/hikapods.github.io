@@ -1,0 +1,42 @@
+.role {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.role-head,
+.role-subhead {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.role-head h2 {
+  margin: 0;
+}
+
+.home-links {
+  margin: 1.75rem 0;
+}
+
+.mood-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.placeholder-tile {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .mood-grid {
+    grid-template-columns: 1fr;
+  }
+}
