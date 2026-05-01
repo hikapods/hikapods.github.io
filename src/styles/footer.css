@@ -1,0 +1,7 @@
+.footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 2rem 3rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
