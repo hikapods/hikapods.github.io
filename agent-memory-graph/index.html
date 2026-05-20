@@ -6,17 +6,27 @@
   <title>Agent Memory Injection Graph</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <main>
-    <section class="header">
+  <main class="page-shell">
+    <section class="hero">
       <p class="eyebrow">Agent in the Middle</p>
+
       <h1>Persistent Memory Injection Graph</h1>
+
       <p class="subtitle">
-        A research map of delivery mechanisms, attribution boundaries, memory outcomes, and behavioral consequences in Claude Code experiments. Click any node to inspect its role in the thesis model.
+        An interactive research map of delivery mechanisms, attribution boundaries,
+        memory outcomes, and behavioral consequences in Claude Code experiments.
       </p>
+
+      <div class="hero-meta">
+        <span>Claude Code memory behavior</span>
+        <span>Attribution filter</span>
+        <span>Trust transfer via delegation</span>
+      </div>
     </section>
 
-    <section class="legend">
+    <section class="legend" aria-label="Graph legend">
       <span class="pill core">Core</span>
       <span class="pill delivery">Delivery</span>
       <span class="pill boundary">Boundary</span>
@@ -27,11 +37,29 @@
       <span class="pill future">Future Work</span>
     </section>
 
-    <section class="graph-wrap">
-      <svg id="graph"></svg>
-      <aside id="details">
+    <section class="workspace">
+      <div class="graph-card">
+        <div class="graph-topbar">
+          <div>
+            <p class="card-kicker">Interactive systems map</p>
+            <h2>Click a node to isolate its relationships</h2>
+          </div>
+
+          <div class="graph-stats">
+            <span id="node-count">0 nodes</span>
+            <span id="link-count">0 links</span>
+          </div>
+        </div>
+
+        <svg id="graph" role="img" aria-label="Agent memory injection graph"></svg>
+      </div>
+
+      <aside id="details" class="details-card">
+        <p class="details-kicker">Selected Node</p>
         <h2>Select a node</h2>
-        <p class="muted">Click a node to inspect its role in the thesis model.</p>
+        <p>
+          Click any node to focus its direct relationships and inspect its role in the thesis model.
+        </p>
       </aside>
     </section>
   </main>
